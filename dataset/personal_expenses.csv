@@ -1,0 +1,1001 @@
+Date,Category,Payment_Method,Amount,Day_of_Week,Month,Is_Weekend
+2025-01-01,Travel,Debit Card,211.46,2,1,0
+2025-01-01,Bills,Cash,308.38,2,1,0
+2025-01-01,Bills,Net Banking,2403.26,2,1,0
+2025-01-01,Entertainment,UPI,2659.96,2,1,0
+2025-01-01,Education,Cash,2694.74,2,1,0
+2025-01-01,Travel,UPI,2415.5,2,1,0
+2025-01-02,Shopping,UPI,2093.17,3,1,0
+2025-01-02,Transport,Credit Card,3487.53,3,1,0
+2025-01-02,Transport,Debit Card,4316.84,3,1,0
+2025-01-03,Entertainment,Credit Card,4142.4,4,1,0
+2025-01-04,Entertainment,Debit Card,4748.58,5,1,1
+2025-01-04,Education,UPI,2482.52,5,1,1
+2025-01-04,Education,Net Banking,3662.81,5,1,1
+2025-01-04,Healthcare,UPI,1106.3,5,1,1
+2025-01-05,Travel,Cash,3589.44,6,1,1
+2025-01-05,Transport,Net Banking,2820.46,6,1,1
+2025-01-05,Travel,Credit Card,2874.72,6,1,1
+2025-01-05,Education,Debit Card,1632.35,6,1,1
+2025-01-05,Food,Net Banking,4776.49,6,1,1
+2025-01-06,Entertainment,Cash,1755.79,0,1,0
+2025-01-06,Shopping,Cash,1233.84,0,1,0
+2025-01-06,Food,UPI,4321.26,0,1,0
+2025-01-06,Healthcare,Debit Card,1141.42,0,1,0
+2025-01-07,Travel,Credit Card,520.51,1,1,0
+2025-01-07,Transport,Credit Card,4415.86,1,1,0
+2025-01-08,Food,UPI,4033.53,2,1,0
+2025-01-08,Food,Cash,544.34,2,1,0
+2025-01-08,Healthcare,Credit Card,761.88,2,1,0
+2025-01-09,Travel,Debit Card,2233.31,3,1,0
+2025-01-09,Entertainment,Net Banking,865.88,3,1,0
+2025-01-09,Entertainment,UPI,4588.12,3,1,0
+2025-01-10,Healthcare,Cash,2205.76,4,1,0
+2025-01-10,Food,UPI,2769.15,4,1,0
+2025-01-12,Transport,Net Banking,1413.96,6,1,1
+2025-01-12,Entertainment,Credit Card,472.44,6,1,1
+2025-01-12,Transport,Cash,1317.44,6,1,1
+2025-01-13,Shopping,Net Banking,2215.54,0,1,0
+2025-01-13,Travel,Cash,1967.59,0,1,0
+2025-01-13,Healthcare,Credit Card,4511.42,0,1,0
+2025-01-13,Transport,Net Banking,3452.66,0,1,0
+2025-01-14,Travel,Credit Card,1175.68,1,1,0
+2025-01-14,Bills,Debit Card,3698.63,1,1,0
+2025-01-14,Travel,Cash,1313.78,1,1,0
+2025-01-14,Travel,UPI,1511.45,1,1,0
+2025-01-15,Transport,Debit Card,4985.54,2,1,0
+2025-01-15,Bills,UPI,4001.8,2,1,0
+2025-01-15,Healthcare,Credit Card,274.75,2,1,0
+2025-01-16,Transport,UPI,2636.1,3,1,0
+2025-01-17,Education,Debit Card,3389.31,4,1,0
+2025-01-18,Shopping,Net Banking,3248.18,5,1,1
+2025-01-19,Food,Cash,4218.27,6,1,1
+2025-01-19,Shopping,Debit Card,4654.35,6,1,1
+2025-01-20,Education,Cash,4315.63,0,1,0
+2025-01-20,Transport,Debit Card,227.9,0,1,0
+2025-01-20,Travel,Net Banking,532.7,0,1,0
+2025-01-21,Transport,Credit Card,3614.04,1,1,0
+2025-01-21,Shopping,Credit Card,229.62,1,1,0
+2025-01-22,Food,Cash,3195.45,2,1,0
+2025-01-22,Education,Net Banking,2220.77,2,1,0
+2025-01-22,Education,Credit Card,3675.62,2,1,0
+2025-01-23,Healthcare,Credit Card,1064.66,3,1,0
+2025-01-23,Food,Credit Card,238.01,3,1,0
+2025-01-25,Healthcare,Credit Card,4219.04,5,1,1
+2025-01-25,Transport,Net Banking,306.91,5,1,1
+2025-01-25,Transport,UPI,1057.71,5,1,1
+2025-01-26,Travel,Credit Card,2438.38,6,1,1
+2025-01-26,Food,UPI,2166.13,6,1,1
+2025-01-26,Travel,UPI,2359.71,6,1,1
+2025-01-27,Travel,Cash,4405.32,0,1,0
+2025-01-28,Entertainment,Net Banking,2265.63,1,1,0
+2025-01-28,Transport,Credit Card,3711.37,1,1,0
+2025-01-28,Shopping,Net Banking,1989.53,1,1,0
+2025-01-28,Shopping,Net Banking,1684.7,1,1,0
+2025-01-28,Transport,Debit Card,1513.69,1,1,0
+2025-01-29,Travel,Credit Card,3809.93,2,1,0
+2025-01-29,Education,UPI,2987.75,2,1,0
+2025-01-30,Education,Cash,4600.97,3,1,0
+2025-01-31,Food,Net Banking,536.26,4,1,0
+2025-02-02,Entertainment,Cash,4491.07,6,2,1
+2025-02-02,Food,UPI,3030.48,6,2,1
+2025-02-02,Travel,UPI,1460.29,6,2,1
+2025-02-03,Shopping,Cash,4278.4,0,2,0
+2025-02-03,Travel,Credit Card,1962.3,0,2,0
+2025-02-03,Healthcare,Net Banking,1719.83,0,2,0
+2025-02-03,Bills,Credit Card,4099.23,0,2,0
+2025-02-04,Healthcare,Credit Card,4003.04,1,2,0
+2025-02-04,Transport,Net Banking,3824.85,1,2,0
+2025-02-04,Education,Debit Card,2171.72,1,2,0
+2025-02-04,Entertainment,Net Banking,4417.18,1,2,0
+2025-02-04,Bills,UPI,4292.79,1,2,0
+2025-02-05,Bills,Net Banking,669.37,2,2,0
+2025-02-05,Travel,Net Banking,434.19,2,2,0
+2025-02-05,Healthcare,Cash,4940.92,2,2,0
+2025-02-05,Travel,UPI,4688.6,2,2,0
+2025-02-06,Bills,UPI,4156.46,3,2,0
+2025-02-06,Transport,Net Banking,2025.55,3,2,0
+2025-02-06,Food,Cash,730.74,3,2,0
+2025-02-07,Healthcare,Cash,269.72,4,2,0
+2025-02-07,Entertainment,Debit Card,2437.21,4,2,0
+2025-02-08,Shopping,UPI,1375.49,5,2,1
+2025-02-08,Bills,Cash,2683.51,5,2,1
+2025-02-08,Healthcare,UPI,4539.37,5,2,1
+2025-02-08,Food,Credit Card,4555.17,5,2,1
+2025-02-08,Bills,Net Banking,4229.03,5,2,1
+2025-02-08,Bills,Net Banking,3465.5,5,2,1
+2025-02-08,Education,Cash,2109.8,5,2,1
+2025-02-09,Travel,UPI,4027.41,6,2,1
+2025-02-10,Food,Credit Card,1448.03,0,2,0
+2025-02-10,Travel,UPI,2624.94,0,2,0
+2025-02-10,Transport,Net Banking,3638.04,0,2,0
+2025-02-11,Food,Cash,3297.86,1,2,0
+2025-02-11,Transport,Debit Card,3612.97,1,2,0
+2025-02-11,Education,Cash,4997.74,1,2,0
+2025-02-12,Travel,Debit Card,4802.83,2,2,0
+2025-02-12,Shopping,Net Banking,1527.25,2,2,0
+2025-02-13,Healthcare,Cash,3088.2,3,2,0
+2025-02-13,Shopping,Net Banking,599.34,3,2,0
+2025-02-13,Entertainment,UPI,1239.89,3,2,0
+2025-02-13,Healthcare,Debit Card,4891.41,3,2,0
+2025-02-14,Transport,Credit Card,481.54,4,2,0
+2025-02-15,Transport,Credit Card,701.02,5,2,1
+2025-02-15,Shopping,UPI,4962.59,5,2,1
+2025-02-15,Entertainment,UPI,3620.9,5,2,1
+2025-02-16,Travel,Cash,186.22,6,2,1
+2025-02-16,Bills,Cash,3972.98,6,2,1
+2025-02-16,Bills,Cash,2682.97,6,2,1
+2025-02-16,Shopping,Debit Card,3545.66,6,2,1
+2025-02-16,Travel,Debit Card,2003.94,6,2,1
+2025-02-17,Education,Net Banking,4142.73,0,2,0
+2025-02-17,Entertainment,Cash,2185.33,0,2,0
+2025-02-17,Education,Cash,885.83,0,2,0
+2025-02-18,Shopping,Cash,1327.96,1,2,0
+2025-02-18,Bills,Net Banking,1997.57,1,2,0
+2025-02-19,Healthcare,Debit Card,1119.65,2,2,0
+2025-02-20,Travel,Credit Card,185.73,3,2,0
+2025-02-20,Food,Debit Card,114.5,3,2,0
+2025-02-20,Food,Cash,811.34,3,2,0
+2025-02-20,Healthcare,Cash,1458.58,3,2,0
+2025-02-20,Education,Net Banking,3639.52,3,2,0
+2025-02-20,Entertainment,Net Banking,4536.78,3,2,0
+2025-02-21,Healthcare,Credit Card,3271.3,4,2,0
+2025-02-21,Entertainment,Credit Card,1088.28,4,2,0
+2025-02-21,Food,Cash,1497.95,4,2,0
+2025-02-22,Education,UPI,3641.85,5,2,1
+2025-02-22,Bills,Net Banking,2678.87,5,2,1
+2025-02-22,Transport,Net Banking,4865.24,5,2,1
+2025-02-22,Entertainment,Credit Card,2767.45,5,2,1
+2025-02-22,Education,Cash,1584.5,5,2,1
+2025-02-22,Bills,Net Banking,3766.11,5,2,1
+2025-02-22,Food,Net Banking,2766.75,5,2,1
+2025-02-23,Shopping,Cash,3000.14,6,2,1
+2025-02-23,Transport,Debit Card,139.1,6,2,1
+2025-02-23,Shopping,Credit Card,3817.39,6,2,1
+2025-02-23,Bills,Net Banking,3426.86,6,2,1
+2025-02-23,Travel,UPI,3013.53,6,2,1
+2025-02-23,Transport,Cash,2327.8,6,2,1
+2025-02-23,Transport,Credit Card,1209.21,6,2,1
+2025-02-24,Travel,Credit Card,1724.4,0,2,0
+2025-02-25,Travel,Cash,2745.3,1,2,0
+2025-02-25,Healthcare,Credit Card,4783.78,1,2,0
+2025-02-26,Education,Debit Card,1112.41,2,2,0
+2025-02-27,Travel,Cash,691.52,3,2,0
+2025-02-27,Food,Net Banking,2535.66,3,2,0
+2025-02-27,Transport,Debit Card,4735.89,3,2,0
+2025-02-27,Transport,Cash,2406.04,3,2,0
+2025-02-27,Education,Net Banking,3879.02,3,2,0
+2025-02-27,Education,Debit Card,2248.43,3,2,0
+2025-02-28,Food,Net Banking,4147.95,4,2,0
+2025-03-01,Healthcare,Debit Card,4216.53,5,3,1
+2025-03-01,Entertainment,Debit Card,174.45,5,3,1
+2025-03-02,Healthcare,Cash,3609.84,6,3,1
+2025-03-02,Entertainment,Net Banking,52.19,6,3,1
+2025-03-03,Entertainment,Net Banking,3609.43,0,3,0
+2025-03-03,Food,Cash,80.14,0,3,0
+2025-03-03,Entertainment,Credit Card,3371.72,0,3,0
+2025-03-03,Bills,Cash,2559.9,0,3,0
+2025-03-04,Education,Debit Card,1815.52,1,3,0
+2025-03-04,Shopping,Net Banking,2582.82,1,3,0
+2025-03-04,Food,UPI,804.02,1,3,0
+2025-03-04,Education,Credit Card,3449.96,1,3,0
+2025-03-06,Shopping,Credit Card,344.38,3,3,0
+2025-03-06,Education,Debit Card,2285.9,3,3,0
+2025-03-06,Food,Debit Card,2764.49,3,3,0
+2025-03-07,Bills,Cash,1259.48,4,3,0
+2025-03-07,Healthcare,UPI,4326.61,4,3,0
+2025-03-08,Bills,Debit Card,1584.92,5,3,1
+2025-03-09,Food,Net Banking,2397.73,6,3,1
+2025-03-09,Bills,Cash,996.04,6,3,1
+2025-03-10,Shopping,UPI,1662.82,0,3,0
+2025-03-10,Transport,UPI,159.03,0,3,0
+2025-03-10,Bills,Debit Card,4161.91,0,3,0
+2025-03-10,Transport,Debit Card,1994.33,0,3,0
+2025-03-11,Travel,Cash,4540.64,1,3,0
+2025-03-11,Bills,Credit Card,2435.24,1,3,0
+2025-03-13,Education,UPI,350.11,3,3,0
+2025-03-13,Shopping,UPI,1449.59,3,3,0
+2025-03-14,Travel,UPI,4516.07,4,3,0
+2025-03-15,Education,Net Banking,3617.24,5,3,1
+2025-03-16,Shopping,Credit Card,1394.27,6,3,1
+2025-03-16,Transport,Cash,2432.6,6,3,1
+2025-03-16,Travel,Cash,4953.2,6,3,1
+2025-03-16,Healthcare,Credit Card,753.74,6,3,1
+2025-03-17,Bills,Debit Card,643.77,0,3,0
+2025-03-17,Transport,Debit Card,4998.58,0,3,0
+2025-03-17,Food,Cash,3565.04,0,3,0
+2025-03-19,Entertainment,Credit Card,2890.51,2,3,0
+2025-03-19,Travel,Debit Card,4909.18,2,3,0
+2025-03-19,Healthcare,UPI,2989.32,2,3,0
+2025-03-21,Travel,Debit Card,2108.2,4,3,0
+2025-03-22,Healthcare,Net Banking,3337.73,5,3,1
+2025-03-22,Transport,Cash,1418.39,5,3,1
+2025-03-22,Food,Cash,120.24,5,3,1
+2025-03-22,Food,Net Banking,1172.32,5,3,1
+2025-03-23,Entertainment,Credit Card,428.11,6,3,1
+2025-03-24,Shopping,Debit Card,1717.98,0,3,0
+2025-03-24,Bills,Net Banking,4243.61,0,3,0
+2025-03-25,Shopping,UPI,549.66,1,3,0
+2025-03-26,Food,Net Banking,1417.37,2,3,0
+2025-03-27,Shopping,Cash,1076.18,3,3,0
+2025-03-27,Shopping,Credit Card,4405.12,3,3,0
+2025-03-27,Entertainment,UPI,1842.77,3,3,0
+2025-03-29,Shopping,Net Banking,1887.48,5,3,1
+2025-03-30,Food,Cash,3559.62,6,3,1
+2025-03-30,Education,Cash,2748.27,6,3,1
+2025-03-31,Entertainment,Cash,4199.41,0,3,0
+2025-03-31,Healthcare,Debit Card,4366.64,0,3,0
+2025-03-31,Travel,Credit Card,2726.64,0,3,0
+2025-03-31,Transport,Credit Card,3240.13,0,3,0
+2025-04-01,Shopping,Net Banking,624.31,1,4,0
+2025-04-02,Shopping,Net Banking,2498.64,2,4,0
+2025-04-02,Healthcare,Net Banking,2917.37,2,4,0
+2025-04-02,Shopping,Debit Card,2396.33,2,4,0
+2025-04-02,Education,Credit Card,1169.43,2,4,0
+2025-04-03,Travel,Cash,3181.09,3,4,0
+2025-04-03,Transport,UPI,2043.68,3,4,0
+2025-04-04,Travel,Net Banking,3835.36,4,4,0
+2025-04-04,Healthcare,Net Banking,2334.16,4,4,0
+2025-04-05,Travel,Debit Card,3557.02,5,4,1
+2025-04-05,Shopping,Debit Card,4011.76,5,4,1
+2025-04-05,Food,Debit Card,2782.35,5,4,1
+2025-04-05,Food,Debit Card,202.41,5,4,1
+2025-04-05,Entertainment,Credit Card,2717.12,5,4,1
+2025-04-06,Entertainment,Debit Card,4522.86,6,4,1
+2025-04-06,Transport,Credit Card,3785.38,6,4,1
+2025-04-06,Food,Debit Card,4118.54,6,4,1
+2025-04-06,Healthcare,Cash,1926.18,6,4,1
+2025-04-06,Shopping,Cash,1272.19,6,4,1
+2025-04-07,Bills,Debit Card,4131.45,0,4,0
+2025-04-07,Education,UPI,272.03,0,4,0
+2025-04-08,Education,Net Banking,1353.41,1,4,0
+2025-04-08,Shopping,UPI,3312.61,1,4,0
+2025-04-08,Travel,Net Banking,345.6,1,4,0
+2025-04-09,Travel,UPI,60.41,2,4,0
+2025-04-09,Food,Credit Card,246.84,2,4,0
+2025-04-09,Transport,Cash,3330.19,2,4,0
+2025-04-09,Shopping,Debit Card,3700.95,2,4,0
+2025-04-09,Healthcare,Cash,78.05,2,4,0
+2025-04-09,Healthcare,Cash,4743.14,2,4,0
+2025-04-09,Healthcare,UPI,1850.28,2,4,0
+2025-04-09,Shopping,Cash,2931.93,2,4,0
+2025-04-09,Shopping,UPI,2937.12,2,4,0
+2025-04-10,Shopping,Net Banking,705.24,3,4,0
+2025-04-10,Entertainment,UPI,2360.57,3,4,0
+2025-04-10,Healthcare,Debit Card,2172.99,3,4,0
+2025-04-10,Food,Debit Card,2417.39,3,4,0
+2025-04-11,Healthcare,Credit Card,4042.62,4,4,0
+2025-04-11,Bills,Debit Card,1979.31,4,4,0
+2025-04-11,Healthcare,Net Banking,2058.47,4,4,0
+2025-04-11,Transport,UPI,4291.53,4,4,0
+2025-04-11,Shopping,Net Banking,551.24,4,4,0
+2025-04-13,Shopping,Debit Card,571.03,6,4,1
+2025-04-13,Healthcare,Cash,4493.49,6,4,1
+2025-04-13,Healthcare,Cash,1414.81,6,4,1
+2025-04-13,Transport,Net Banking,2024.24,6,4,1
+2025-04-14,Bills,Credit Card,2685.84,0,4,0
+2025-04-14,Food,Cash,4920.01,0,4,0
+2025-04-15,Entertainment,Debit Card,1700.37,1,4,0
+2025-04-15,Education,UPI,3374.63,1,4,0
+2025-04-16,Education,Credit Card,3758.95,2,4,0
+2025-04-16,Education,Debit Card,1600.37,2,4,0
+2025-04-16,Bills,Net Banking,1109.09,2,4,0
+2025-04-17,Travel,Debit Card,3413.77,3,4,0
+2025-04-17,Education,Credit Card,116.34,3,4,0
+2025-04-18,Transport,Debit Card,996.74,4,4,0
+2025-04-18,Entertainment,Credit Card,2922.1,4,4,0
+2025-04-19,Shopping,Credit Card,3810.08,5,4,1
+2025-04-19,Shopping,Cash,3221.15,5,4,1
+2025-04-21,Transport,Credit Card,3807.39,0,4,0
+2025-04-21,Education,UPI,4283.27,0,4,0
+2025-04-21,Education,Debit Card,4485.4,0,4,0
+2025-04-21,Food,Net Banking,285.82,0,4,0
+2025-04-21,Bills,UPI,1301.43,0,4,0
+2025-04-22,Food,Credit Card,64.46,1,4,0
+2025-04-22,Transport,Net Banking,4646.87,1,4,0
+2025-04-22,Shopping,UPI,1840.47,1,4,0
+2025-04-22,Transport,Debit Card,4781.33,1,4,0
+2025-04-23,Shopping,Credit Card,1928.54,2,4,0
+2025-04-23,Travel,Credit Card,2179.01,2,4,0
+2025-04-23,Travel,Net Banking,886.95,2,4,0
+2025-04-23,Healthcare,Debit Card,2390.84,2,4,0
+2025-04-23,Bills,Net Banking,687.8,2,4,0
+2025-04-23,Transport,Debit Card,2816.95,2,4,0
+2025-04-23,Travel,Debit Card,342.51,2,4,0
+2025-04-24,Bills,Credit Card,3977.3,3,4,0
+2025-04-24,Bills,Credit Card,3207.49,3,4,0
+2025-04-25,Travel,Cash,4108.0,4,4,0
+2025-04-26,Shopping,Debit Card,3001.79,5,4,1
+2025-04-26,Entertainment,UPI,1350.24,5,4,1
+2025-04-26,Shopping,Debit Card,68.89,5,4,1
+2025-04-27,Entertainment,Cash,1956.34,6,4,1
+2025-04-27,Food,Debit Card,486.6,6,4,1
+2025-04-28,Travel,Debit Card,1189.74,0,4,0
+2025-04-28,Shopping,Net Banking,3921.75,0,4,0
+2025-04-28,Entertainment,Credit Card,638.43,0,4,0
+2025-04-28,Food,UPI,1813.12,0,4,0
+2025-04-29,Healthcare,Net Banking,4658.5,1,4,0
+2025-04-29,Entertainment,UPI,2862.06,1,4,0
+2025-04-30,Education,Net Banking,3944.41,2,4,0
+2025-04-30,Entertainment,Cash,4185.63,2,4,0
+2025-05-01,Bills,Net Banking,1608.85,3,5,0
+2025-05-01,Shopping,UPI,4207.09,3,5,0
+2025-05-02,Transport,Cash,4116.09,4,5,0
+2025-05-02,Bills,Debit Card,4901.54,4,5,0
+2025-05-02,Travel,Credit Card,3455.82,4,5,0
+2025-05-02,Bills,Cash,1414.28,4,5,0
+2025-05-02,Healthcare,Net Banking,4511.85,4,5,0
+2025-05-02,Healthcare,Cash,985.75,4,5,0
+2025-05-03,Education,UPI,3193.69,5,5,1
+2025-05-04,Bills,Credit Card,1170.44,6,5,1
+2025-05-04,Travel,Credit Card,2007.4,6,5,1
+2025-05-05,Food,Net Banking,3246.42,0,5,0
+2025-05-06,Transport,Credit Card,1428.28,1,5,0
+2025-05-06,Bills,Net Banking,3629.48,1,5,0
+2025-05-06,Transport,Cash,4200.82,1,5,0
+2025-05-06,Food,Net Banking,680.9,1,5,0
+2025-05-06,Education,Debit Card,3395.45,1,5,0
+2025-05-06,Travel,Debit Card,2318.26,1,5,0
+2025-05-07,Travel,UPI,4956.75,2,5,0
+2025-05-07,Travel,Credit Card,203.14,2,5,0
+2025-05-07,Travel,Debit Card,4449.99,2,5,0
+2025-05-08,Travel,Credit Card,2092.74,3,5,0
+2025-05-08,Food,UPI,2174.45,3,5,0
+2025-05-08,Transport,Net Banking,4227.43,3,5,0
+2025-05-08,Shopping,Net Banking,4040.67,3,5,0
+2025-05-09,Shopping,UPI,3311.18,4,5,0
+2025-05-09,Bills,Cash,974.28,4,5,0
+2025-05-09,Transport,Net Banking,4855.17,4,5,0
+2025-05-10,Food,Credit Card,4021.65,5,5,1
+2025-05-10,Education,Net Banking,3553.06,5,5,1
+2025-05-11,Healthcare,Net Banking,3398.31,6,5,1
+2025-05-11,Entertainment,Net Banking,824.09,6,5,1
+2025-05-11,Shopping,Debit Card,4838.41,6,5,1
+2025-05-11,Bills,UPI,632.34,6,5,1
+2025-05-12,Shopping,Net Banking,4339.41,0,5,0
+2025-05-13,Transport,Credit Card,4155.49,1,5,0
+2025-05-13,Food,Debit Card,3240.73,1,5,0
+2025-05-13,Transport,Debit Card,2795.55,1,5,0
+2025-05-13,Food,Net Banking,335.63,1,5,0
+2025-05-13,Education,Net Banking,4537.53,1,5,0
+2025-05-14,Bills,Credit Card,4335.81,2,5,0
+2025-05-14,Entertainment,UPI,828.77,2,5,0
+2025-05-14,Entertainment,UPI,2129.59,2,5,0
+2025-05-15,Bills,Debit Card,2811.21,3,5,0
+2025-05-15,Bills,Debit Card,295.01,3,5,0
+2025-05-15,Transport,Net Banking,159.07,3,5,0
+2025-05-16,Shopping,Debit Card,2361.49,4,5,0
+2025-05-16,Education,Cash,3561.45,4,5,0
+2025-05-16,Transport,Cash,515.48,4,5,0
+2025-05-17,Education,Credit Card,2271.63,5,5,1
+2025-05-17,Healthcare,Debit Card,409.72,5,5,1
+2025-05-18,Shopping,UPI,1807.45,6,5,1
+2025-05-19,Education,UPI,3799.54,0,5,0
+2025-05-19,Transport,Debit Card,4809.49,0,5,0
+2025-05-20,Travel,Cash,2348.94,1,5,0
+2025-05-20,Shopping,Cash,2530.39,1,5,0
+2025-05-21,Healthcare,Net Banking,1308.45,2,5,0
+2025-05-21,Bills,Credit Card,3622.52,2,5,0
+2025-05-22,Bills,UPI,2176.5,3,5,0
+2025-05-22,Entertainment,Net Banking,1951.99,3,5,0
+2025-05-23,Entertainment,Cash,2278.11,4,5,0
+2025-05-23,Entertainment,Debit Card,4874.23,4,5,0
+2025-05-23,Bills,UPI,4595.13,4,5,0
+2025-05-24,Food,Net Banking,2916.92,5,5,1
+2025-05-24,Healthcare,Cash,4631.9,5,5,1
+2025-05-24,Transport,UPI,1367.53,5,5,1
+2025-05-24,Transport,Cash,216.66,5,5,1
+2025-05-24,Travel,UPI,4349.33,5,5,1
+2025-05-24,Entertainment,UPI,4092.95,5,5,1
+2025-05-24,Travel,Debit Card,1454.95,5,5,1
+2025-05-25,Healthcare,UPI,693.74,6,5,1
+2025-05-25,Healthcare,Cash,2018.36,6,5,1
+2025-05-25,Food,Credit Card,1609.98,6,5,1
+2025-05-25,Healthcare,Debit Card,99.95,6,5,1
+2025-05-25,Transport,Credit Card,4657.89,6,5,1
+2025-05-26,Bills,Cash,1485.35,0,5,0
+2025-05-26,Travel,Cash,2108.92,0,5,0
+2025-05-26,Shopping,Net Banking,4402.31,0,5,0
+2025-05-27,Shopping,Net Banking,2464.86,1,5,0
+2025-05-27,Travel,Net Banking,2253.97,1,5,0
+2025-05-27,Healthcare,Cash,513.68,1,5,0
+2025-05-27,Shopping,UPI,4945.69,1,5,0
+2025-05-27,Healthcare,Net Banking,3782.41,1,5,0
+2025-05-27,Shopping,Credit Card,1979.87,1,5,0
+2025-05-28,Food,Net Banking,3149.57,2,5,0
+2025-05-28,Entertainment,Cash,4392.45,2,5,0
+2025-05-28,Travel,Debit Card,3396.74,2,5,0
+2025-05-29,Bills,UPI,2782.74,3,5,0
+2025-05-30,Bills,Debit Card,271.65,4,5,0
+2025-05-30,Food,Credit Card,2612.1,4,5,0
+2025-05-30,Food,UPI,4272.79,4,5,0
+2025-05-31,Shopping,Net Banking,1140.12,5,5,1
+2025-05-31,Healthcare,UPI,4153.64,5,5,1
+2025-05-31,Entertainment,Debit Card,4427.9,5,5,1
+2025-05-31,Travel,Credit Card,4185.27,5,5,1
+2025-05-31,Entertainment,Debit Card,1135.41,5,5,1
+2025-06-01,Shopping,UPI,4055.46,6,6,1
+2025-06-01,Travel,Cash,3827.62,6,6,1
+2025-06-01,Bills,Net Banking,4477.54,6,6,1
+2025-06-01,Shopping,Credit Card,1377.29,6,6,1
+2025-06-01,Education,Credit Card,901.84,6,6,1
+2025-06-01,Bills,Net Banking,701.88,6,6,1
+2025-06-02,Entertainment,Cash,3040.15,0,6,0
+2025-06-02,Shopping,Credit Card,1995.22,0,6,0
+2025-06-03,Travel,Debit Card,3465.98,1,6,0
+2025-06-03,Education,Net Banking,1853.55,1,6,0
+2025-06-03,Education,Cash,795.08,1,6,0
+2025-06-04,Education,UPI,4109.06,2,6,0
+2025-06-04,Travel,Credit Card,1266.75,2,6,0
+2025-06-05,Shopping,Net Banking,2741.84,3,6,0
+2025-06-06,Bills,Credit Card,1984.11,4,6,0
+2025-06-07,Education,UPI,2014.14,5,6,1
+2025-06-07,Food,Cash,777.96,5,6,1
+2025-06-07,Bills,UPI,4772.46,5,6,1
+2025-06-09,Shopping,Credit Card,3865.36,0,6,0
+2025-06-09,Transport,Cash,3808.28,0,6,0
+2025-06-09,Bills,UPI,1737.04,0,6,0
+2025-06-09,Transport,Debit Card,4478.48,0,6,0
+2025-06-09,Food,Cash,1843.23,0,6,0
+2025-06-09,Bills,Debit Card,3275.76,0,6,0
+2025-06-09,Education,Net Banking,4205.33,0,6,0
+2025-06-10,Bills,Cash,2050.99,1,6,0
+2025-06-10,Bills,Debit Card,2264.97,1,6,0
+2025-06-10,Shopping,UPI,4855.29,1,6,0
+2025-06-10,Bills,Credit Card,477.8,1,6,0
+2025-06-11,Education,Cash,2511.7,2,6,0
+2025-06-11,Shopping,Debit Card,3980.25,2,6,0
+2025-06-12,Healthcare,Credit Card,2391.21,3,6,0
+2025-06-12,Food,UPI,3203.6,3,6,0
+2025-06-12,Healthcare,Net Banking,2245.11,3,6,0
+2025-06-12,Bills,UPI,1596.13,3,6,0
+2025-06-13,Bills,Debit Card,61.47,4,6,0
+2025-06-13,Shopping,Net Banking,4559.79,4,6,0
+2025-06-13,Shopping,Debit Card,3256.18,4,6,0
+2025-06-14,Bills,UPI,3117.69,5,6,1
+2025-06-14,Travel,Net Banking,4483.85,5,6,1
+2025-06-14,Education,Cash,1734.88,5,6,1
+2025-06-15,Healthcare,Debit Card,1134.63,6,6,1
+2025-06-16,Travel,UPI,489.76,0,6,0
+2025-06-16,Bills,Debit Card,3391.94,0,6,0
+2025-06-17,Healthcare,Cash,1394.16,1,6,0
+2025-06-17,Education,UPI,65.68,1,6,0
+2025-06-18,Food,Debit Card,2375.23,2,6,0
+2025-06-19,Entertainment,Net Banking,83.22,3,6,0
+2025-06-19,Transport,Cash,609.07,3,6,0
+2025-06-19,Entertainment,Debit Card,2587.97,3,6,0
+2025-06-19,Healthcare,Net Banking,3949.18,3,6,0
+2025-06-19,Entertainment,Cash,4049.71,3,6,0
+2025-06-19,Food,Debit Card,2042.11,3,6,0
+2025-06-20,Healthcare,Net Banking,598.2,4,6,0
+2025-06-21,Bills,Debit Card,389.1,5,6,1
+2025-06-21,Bills,UPI,4138.89,5,6,1
+2025-06-21,Education,Credit Card,3676.54,5,6,1
+2025-06-21,Education,Cash,1518.8,5,6,1
+2025-06-22,Transport,UPI,3190.4,6,6,1
+2025-06-22,Travel,Net Banking,2735.55,6,6,1
+2025-06-22,Transport,Net Banking,861.21,6,6,1
+2025-06-22,Bills,Cash,738.62,6,6,1
+2025-06-22,Food,Cash,2558.03,6,6,1
+2025-06-22,Bills,UPI,64.26,6,6,1
+2025-06-23,Travel,Cash,4127.7,0,6,0
+2025-06-23,Transport,Cash,813.89,0,6,0
+2025-06-24,Shopping,UPI,767.58,1,6,0
+2025-06-25,Transport,Net Banking,2341.12,2,6,0
+2025-06-25,Transport,Credit Card,2026.88,2,6,0
+2025-06-26,Bills,Cash,4157.33,3,6,0
+2025-06-26,Education,Debit Card,2393.33,3,6,0
+2025-06-26,Education,UPI,391.7,3,6,0
+2025-06-26,Travel,Net Banking,1249.04,3,6,0
+2025-06-27,Shopping,Debit Card,2307.1,4,6,0
+2025-06-27,Transport,Net Banking,3694.19,4,6,0
+2025-06-28,Education,Cash,692.64,5,6,1
+2025-06-28,Shopping,Debit Card,2977.46,5,6,1
+2025-06-29,Transport,Net Banking,2034.66,6,6,1
+2025-06-29,Healthcare,Cash,4849.56,6,6,1
+2025-06-29,Entertainment,Credit Card,3824.29,6,6,1
+2025-06-29,Entertainment,Cash,4046.61,6,6,1
+2025-06-29,Transport,Debit Card,1925.61,6,6,1
+2025-06-30,Shopping,Credit Card,3343.2,0,6,0
+2025-06-30,Entertainment,Credit Card,979.82,0,6,0
+2025-07-01,Food,UPI,4684.79,1,7,0
+2025-07-02,Entertainment,Credit Card,1437.66,2,7,0
+2025-07-02,Healthcare,Cash,3932.88,2,7,0
+2025-07-03,Education,Net Banking,4049.99,3,7,0
+2025-07-03,Entertainment,Credit Card,2686.75,3,7,0
+2025-07-03,Food,Cash,3506.64,3,7,0
+2025-07-04,Shopping,Credit Card,3922.82,4,7,0
+2025-07-05,Shopping,Net Banking,4746.79,5,7,1
+2025-07-05,Bills,Net Banking,2652.77,5,7,1
+2025-07-05,Healthcare,Net Banking,4341.32,5,7,1
+2025-07-06,Entertainment,Net Banking,1308.89,6,7,1
+2025-07-06,Food,Debit Card,609.01,6,7,1
+2025-07-06,Entertainment,Cash,1938.98,6,7,1
+2025-07-06,Food,Cash,3664.72,6,7,1
+2025-07-06,Transport,Debit Card,4403.51,6,7,1
+2025-07-07,Education,Net Banking,506.81,0,7,0
+2025-07-07,Food,UPI,1751.13,0,7,0
+2025-07-07,Education,Credit Card,3140.91,0,7,0
+2025-07-08,Healthcare,Credit Card,3403.07,1,7,0
+2025-07-08,Travel,Credit Card,270.74,1,7,0
+2025-07-09,Bills,Debit Card,3515.17,2,7,0
+2025-07-09,Travel,Net Banking,674.96,2,7,0
+2025-07-09,Bills,Credit Card,869.86,2,7,0
+2025-07-09,Shopping,Cash,4997.36,2,7,0
+2025-07-09,Education,UPI,204.02,2,7,0
+2025-07-09,Entertainment,Credit Card,4898.78,2,7,0
+2025-07-10,Entertainment,UPI,604.08,3,7,0
+2025-07-10,Entertainment,Credit Card,2770.44,3,7,0
+2025-07-10,Bills,Cash,568.8,3,7,0
+2025-07-11,Food,Cash,1485.64,4,7,0
+2025-07-11,Food,Cash,1610.19,4,7,0
+2025-07-11,Travel,Net Banking,1741.82,4,7,0
+2025-07-11,Food,Net Banking,1213.43,4,7,0
+2025-07-11,Healthcare,Net Banking,256.2,4,7,0
+2025-07-11,Food,UPI,3371.17,4,7,0
+2025-07-11,Education,Credit Card,3388.03,4,7,0
+2025-07-13,Entertainment,Net Banking,2374.73,6,7,1
+2025-07-13,Shopping,Net Banking,2204.85,6,7,1
+2025-07-13,Education,UPI,3925.93,6,7,1
+2025-07-14,Shopping,Net Banking,2597.68,0,7,0
+2025-07-14,Food,Credit Card,1306.41,0,7,0
+2025-07-14,Transport,Cash,4174.92,0,7,0
+2025-07-15,Bills,Credit Card,878.43,1,7,0
+2025-07-15,Food,Cash,3678.6,1,7,0
+2025-07-16,Education,Debit Card,2677.15,2,7,0
+2025-07-16,Education,Debit Card,1870.28,2,7,0
+2025-07-17,Bills,Net Banking,278.31,3,7,0
+2025-07-17,Healthcare,UPI,4909.9,3,7,0
+2025-07-17,Travel,Credit Card,3160.75,3,7,0
+2025-07-17,Shopping,Debit Card,4959.13,3,7,0
+2025-07-18,Bills,Credit Card,4198.85,4,7,0
+2025-07-20,Bills,Cash,871.87,6,7,1
+2025-07-20,Shopping,Net Banking,3823.43,6,7,1
+2025-07-20,Healthcare,Net Banking,417.49,6,7,1
+2025-07-21,Food,UPI,2511.42,0,7,0
+2025-07-21,Food,Debit Card,4485.57,0,7,0
+2025-07-21,Healthcare,Debit Card,259.34,0,7,0
+2025-07-21,Entertainment,Net Banking,2756.17,0,7,0
+2025-07-22,Education,UPI,3159.78,1,7,0
+2025-07-22,Transport,Cash,1594.32,1,7,0
+2025-07-22,Entertainment,Debit Card,1887.25,1,7,0
+2025-07-23,Education,Credit Card,782.52,2,7,0
+2025-07-24,Shopping,UPI,3231.95,3,7,0
+2025-07-24,Food,Debit Card,1198.6,3,7,0
+2025-07-25,Travel,UPI,4323.83,4,7,0
+2025-07-25,Transport,Credit Card,747.75,4,7,0
+2025-07-26,Shopping,UPI,3827.39,5,7,1
+2025-07-26,Healthcare,Debit Card,942.52,5,7,1
+2025-07-26,Healthcare,Credit Card,1648.91,5,7,1
+2025-07-27,Travel,Cash,3131.47,6,7,1
+2025-07-27,Education,Cash,1314.69,6,7,1
+2025-07-27,Food,Credit Card,3216.05,6,7,1
+2025-07-31,Travel,Net Banking,2301.85,3,7,0
+2025-07-31,Food,Credit Card,4419.54,3,7,0
+2025-07-31,Education,Net Banking,3098.76,3,7,0
+2025-08-01,Transport,Credit Card,3612.29,4,8,0
+2025-08-01,Healthcare,Net Banking,850.02,4,8,0
+2025-08-02,Food,Credit Card,1600.15,5,8,1
+2025-08-02,Shopping,Cash,1062.08,5,8,1
+2025-08-02,Shopping,Debit Card,3771.27,5,8,1
+2025-08-03,Shopping,Cash,4649.82,6,8,1
+2025-08-03,Travel,Cash,3782.83,6,8,1
+2025-08-03,Shopping,Cash,3946.28,6,8,1
+2025-08-03,Bills,Cash,110.93,6,8,1
+2025-08-03,Healthcare,Cash,2655.08,6,8,1
+2025-08-04,Healthcare,UPI,212.41,0,8,0
+2025-08-04,Transport,Cash,3010.66,0,8,0
+2025-08-05,Food,UPI,693.15,1,8,0
+2025-08-05,Education,UPI,4502.3,1,8,0
+2025-08-05,Food,UPI,2784.94,1,8,0
+2025-08-05,Education,Debit Card,1565.38,1,8,0
+2025-08-05,Shopping,Net Banking,4351.27,1,8,0
+2025-08-05,Transport,Debit Card,1043.22,1,8,0
+2025-08-06,Shopping,Debit Card,4270.16,2,8,0
+2025-08-06,Food,Debit Card,3511.61,2,8,0
+2025-08-06,Entertainment,Cash,4942.66,2,8,0
+2025-08-06,Food,Debit Card,1812.07,2,8,0
+2025-08-06,Bills,Net Banking,2107.24,2,8,0
+2025-08-08,Food,Net Banking,954.9,4,8,0
+2025-08-08,Shopping,Cash,4535.03,4,8,0
+2025-08-08,Transport,Cash,3606.22,4,8,0
+2025-08-08,Education,Cash,2421.4,4,8,0
+2025-08-08,Education,Net Banking,306.88,4,8,0
+2025-08-08,Travel,Debit Card,1372.9,4,8,0
+2025-08-08,Healthcare,Cash,1537.42,4,8,0
+2025-08-09,Food,Cash,2342.7,5,8,1
+2025-08-10,Bills,Credit Card,4747.9,6,8,1
+2025-08-10,Education,Credit Card,1799.63,6,8,1
+2025-08-10,Travel,Debit Card,4868.61,6,8,1
+2025-08-11,Shopping,Net Banking,2036.46,0,8,0
+2025-08-11,Healthcare,UPI,4445.79,0,8,0
+2025-08-11,Entertainment,Cash,4259.83,0,8,0
+2025-08-11,Entertainment,Debit Card,2297.04,0,8,0
+2025-08-11,Shopping,Credit Card,4748.11,0,8,0
+2025-08-12,Education,Cash,3394.12,1,8,0
+2025-08-12,Education,Debit Card,184.52,1,8,0
+2025-08-12,Entertainment,Credit Card,566.8,1,8,0
+2025-08-12,Education,Debit Card,3350.99,1,8,0
+2025-08-13,Shopping,Cash,4224.23,2,8,0
+2025-08-13,Shopping,UPI,4338.61,2,8,0
+2025-08-13,Travel,Net Banking,3709.51,2,8,0
+2025-08-13,Travel,Cash,4832.9,2,8,0
+2025-08-14,Travel,UPI,1934.41,3,8,0
+2025-08-14,Transport,Debit Card,4975.16,3,8,0
+2025-08-14,Transport,UPI,2895.16,3,8,0
+2025-08-15,Transport,Cash,2343.3,4,8,0
+2025-08-15,Transport,UPI,3991.39,4,8,0
+2025-08-15,Healthcare,UPI,4840.39,4,8,0
+2025-08-15,Entertainment,Cash,4462.83,4,8,0
+2025-08-15,Education,Net Banking,3182.89,4,8,0
+2025-08-16,Bills,Net Banking,4394.35,5,8,1
+2025-08-16,Healthcare,Debit Card,3067.67,5,8,1
+2025-08-17,Shopping,Debit Card,654.05,6,8,1
+2025-08-17,Travel,UPI,2749.64,6,8,1
+2025-08-17,Transport,Debit Card,152.32,6,8,1
+2025-08-17,Healthcare,Debit Card,3665.96,6,8,1
+2025-08-17,Bills,UPI,2320.06,6,8,1
+2025-08-18,Food,Credit Card,1425.22,0,8,0
+2025-08-18,Travel,Cash,835.19,0,8,0
+2025-08-19,Education,Debit Card,1307.18,1,8,0
+2025-08-19,Bills,Debit Card,195.35,1,8,0
+2025-08-19,Shopping,Net Banking,4489.94,1,8,0
+2025-08-19,Entertainment,Debit Card,1717.36,1,8,0
+2025-08-19,Education,Debit Card,353.59,1,8,0
+2025-08-21,Healthcare,Net Banking,3601.98,3,8,0
+2025-08-21,Education,Debit Card,894.38,3,8,0
+2025-08-21,Shopping,Net Banking,4657.5,3,8,0
+2025-08-21,Healthcare,Credit Card,2249.61,3,8,0
+2025-08-21,Education,Net Banking,3424.26,3,8,0
+2025-08-21,Food,UPI,768.72,3,8,0
+2025-08-21,Entertainment,Cash,1202.18,3,8,0
+2025-08-21,Shopping,Debit Card,3672.04,3,8,0
+2025-08-22,Food,UPI,1833.87,4,8,0
+2025-08-23,Shopping,Net Banking,1211.53,5,8,1
+2025-08-23,Transport,Net Banking,3917.68,5,8,1
+2025-08-24,Entertainment,Net Banking,670.51,6,8,1
+2025-08-24,Food,Debit Card,1803.63,6,8,1
+2025-08-24,Transport,Debit Card,683.54,6,8,1
+2025-08-25,Travel,UPI,927.0,0,8,0
+2025-08-25,Food,Cash,4735.86,0,8,0
+2025-08-25,Travel,Net Banking,1517.62,0,8,0
+2025-08-26,Transport,Cash,3647.41,1,8,0
+2025-08-26,Transport,UPI,3667.55,1,8,0
+2025-08-26,Travel,Cash,1131.62,1,8,0
+2025-08-27,Food,Credit Card,2838.28,2,8,0
+2025-08-27,Travel,Net Banking,1795.38,2,8,0
+2025-08-27,Education,Net Banking,1182.04,2,8,0
+2025-08-27,Food,Net Banking,2757.47,2,8,0
+2025-08-27,Travel,Cash,2684.67,2,8,0
+2025-08-28,Transport,UPI,2857.5,3,8,0
+2025-08-28,Transport,UPI,1138.04,3,8,0
+2025-08-28,Transport,Credit Card,3829.72,3,8,0
+2025-08-29,Bills,Cash,4123.64,4,8,0
+2025-08-30,Entertainment,Debit Card,3708.18,5,8,1
+2025-08-30,Entertainment,Credit Card,3683.45,5,8,1
+2025-08-30,Healthcare,Debit Card,2049.69,5,8,1
+2025-08-30,Bills,Debit Card,4383.78,5,8,1
+2025-08-31,Healthcare,Net Banking,4105.31,6,8,1
+2025-08-31,Shopping,Cash,941.97,6,8,1
+2025-09-01,Transport,UPI,1578.06,0,9,0
+2025-09-03,Transport,Cash,467.74,2,9,0
+2025-09-03,Education,Net Banking,335.82,2,9,0
+2025-09-04,Healthcare,Debit Card,3125.66,3,9,0
+2025-09-04,Entertainment,Credit Card,3048.49,3,9,0
+2025-09-04,Bills,Cash,1119.45,3,9,0
+2025-09-04,Bills,Net Banking,921.67,3,9,0
+2025-09-04,Education,Debit Card,2935.77,3,9,0
+2025-09-04,Bills,UPI,837.17,3,9,0
+2025-09-06,Shopping,Cash,494.57,5,9,1
+2025-09-06,Healthcare,Net Banking,3035.17,5,9,1
+2025-09-06,Education,Debit Card,2636.57,5,9,1
+2025-09-06,Healthcare,Cash,4873.14,5,9,1
+2025-09-07,Bills,Net Banking,4656.5,6,9,1
+2025-09-07,Healthcare,Cash,3742.01,6,9,1
+2025-09-07,Education,Net Banking,2588.87,6,9,1
+2025-09-08,Food,Debit Card,1155.15,0,9,0
+2025-09-08,Entertainment,Credit Card,4813.44,0,9,0
+2025-09-09,Education,Credit Card,138.83,1,9,0
+2025-09-09,Food,Debit Card,516.05,1,9,0
+2025-09-09,Shopping,Net Banking,4717.77,1,9,0
+2025-09-09,Entertainment,UPI,4355.33,1,9,0
+2025-09-09,Food,UPI,211.6,1,9,0
+2025-09-09,Food,Debit Card,1685.52,1,9,0
+2025-09-09,Shopping,UPI,728.15,1,9,0
+2025-09-10,Travel,Credit Card,2037.16,2,9,0
+2025-09-10,Bills,UPI,2764.19,2,9,0
+2025-09-10,Healthcare,UPI,4236.96,2,9,0
+2025-09-10,Healthcare,Debit Card,1142.69,2,9,0
+2025-09-10,Education,Debit Card,2898.01,2,9,0
+2025-09-10,Food,Cash,4506.59,2,9,0
+2025-09-11,Food,Net Banking,2064.51,3,9,0
+2025-09-11,Education,Debit Card,4557.85,3,9,0
+2025-09-11,Food,Net Banking,3015.65,3,9,0
+2025-09-12,Bills,UPI,2276.72,4,9,0
+2025-09-12,Education,Debit Card,2452.53,4,9,0
+2025-09-12,Travel,Net Banking,3816.23,4,9,0
+2025-09-13,Bills,Net Banking,1639.35,5,9,1
+2025-09-13,Healthcare,Net Banking,1943.77,5,9,1
+2025-09-14,Travel,Net Banking,4206.32,6,9,1
+2025-09-14,Food,Cash,3711.67,6,9,1
+2025-09-14,Food,Cash,2485.06,6,9,1
+2025-09-15,Healthcare,Debit Card,4597.74,0,9,0
+2025-09-15,Healthcare,Net Banking,3117.51,0,9,0
+2025-09-16,Shopping,Net Banking,4392.34,1,9,0
+2025-09-16,Transport,Debit Card,877.3,1,9,0
+2025-09-16,Transport,Credit Card,270.59,1,9,0
+2025-09-16,Travel,Debit Card,2367.36,1,9,0
+2025-09-16,Food,Cash,3895.79,1,9,0
+2025-09-17,Healthcare,Credit Card,4058.81,2,9,0
+2025-09-17,Shopping,Debit Card,1488.41,2,9,0
+2025-09-18,Travel,UPI,1019.41,3,9,0
+2025-09-19,Shopping,Cash,4861.53,4,9,0
+2025-09-19,Shopping,UPI,3876.79,4,9,0
+2025-09-20,Transport,Net Banking,2649.94,5,9,1
+2025-09-21,Transport,Net Banking,2659.77,6,9,1
+2025-09-21,Shopping,Credit Card,1393.62,6,9,1
+2025-09-21,Education,Cash,4100.12,6,9,1
+2025-09-21,Entertainment,Cash,4242.25,6,9,1
+2025-09-21,Food,Debit Card,4243.34,6,9,1
+2025-09-21,Travel,Debit Card,1170.08,6,9,1
+2025-09-22,Healthcare,Net Banking,3350.93,0,9,0
+2025-09-22,Travel,UPI,2735.6,0,9,0
+2025-09-24,Bills,Net Banking,3050.43,2,9,0
+2025-09-24,Bills,Credit Card,1298.92,2,9,0
+2025-09-25,Healthcare,Credit Card,1544.49,3,9,0
+2025-09-25,Food,Cash,1847.35,3,9,0
+2025-09-25,Travel,Credit Card,4377.42,3,9,0
+2025-09-25,Entertainment,UPI,2408.59,3,9,0
+2025-09-25,Transport,Debit Card,3629.59,3,9,0
+2025-09-26,Education,UPI,2100.04,4,9,0
+2025-09-27,Shopping,UPI,1731.9,5,9,1
+2025-09-28,Bills,Net Banking,3804.2,6,9,1
+2025-09-28,Entertainment,Credit Card,3969.02,6,9,1
+2025-09-28,Food,Net Banking,2386.7,6,9,1
+2025-09-28,Entertainment,Debit Card,2497.68,6,9,1
+2025-09-29,Food,Net Banking,4125.38,0,9,0
+2025-09-29,Shopping,Cash,2561.86,0,9,0
+2025-09-30,Transport,UPI,4766.84,1,9,0
+2025-09-30,Food,UPI,3489.67,1,9,0
+2025-09-30,Transport,Debit Card,2972.63,1,9,0
+2025-09-30,Shopping,Debit Card,3503.89,1,9,0
+2025-10-01,Travel,Debit Card,3434.58,2,10,0
+2025-10-01,Food,Debit Card,4132.7,2,10,0
+2025-10-02,Entertainment,Cash,1905.28,3,10,0
+2025-10-02,Food,UPI,3997.86,3,10,0
+2025-10-02,Travel,Cash,2140.8,3,10,0
+2025-10-04,Food,Debit Card,1380.79,5,10,1
+2025-10-04,Education,Debit Card,4973.51,5,10,1
+2025-10-04,Transport,Debit Card,3870.7,5,10,1
+2025-10-04,Healthcare,Cash,2708.19,5,10,1
+2025-10-04,Shopping,Debit Card,196.86,5,10,1
+2025-10-04,Transport,Cash,4950.93,5,10,1
+2025-10-05,Food,Cash,2746.9,6,10,1
+2025-10-06,Food,Debit Card,171.27,0,10,0
+2025-10-06,Education,Cash,800.34,0,10,0
+2025-10-07,Travel,Credit Card,2835.42,1,10,0
+2025-10-07,Bills,Net Banking,250.77,1,10,0
+2025-10-07,Food,Cash,645.22,1,10,0
+2025-10-07,Bills,UPI,2812.0,1,10,0
+2025-10-07,Travel,Net Banking,900.65,1,10,0
+2025-10-08,Bills,Credit Card,3249.93,2,10,0
+2025-10-08,Healthcare,Net Banking,930.55,2,10,0
+2025-10-09,Transport,Net Banking,4392.91,3,10,0
+2025-10-09,Bills,Net Banking,2735.23,3,10,0
+2025-10-09,Healthcare,UPI,1075.12,3,10,0
+2025-10-10,Bills,Cash,558.6,4,10,0
+2025-10-10,Shopping,Credit Card,3639.67,4,10,0
+2025-10-10,Bills,Cash,576.4,4,10,0
+2025-10-10,Healthcare,Cash,3036.29,4,10,0
+2025-10-10,Travel,UPI,2681.42,4,10,0
+2025-10-11,Transport,Debit Card,2280.46,5,10,1
+2025-10-11,Shopping,Credit Card,4531.53,5,10,1
+2025-10-11,Transport,Cash,1095.01,5,10,1
+2025-10-11,Transport,Debit Card,2650.9,5,10,1
+2025-10-12,Healthcare,Debit Card,3686.16,6,10,1
+2025-10-12,Entertainment,Cash,3674.01,6,10,1
+2025-10-12,Education,Debit Card,1593.9,6,10,1
+2025-10-13,Transport,Net Banking,2906.35,0,10,0
+2025-10-13,Healthcare,Cash,1741.93,0,10,0
+2025-10-13,Transport,Credit Card,2907.39,0,10,0
+2025-10-13,Food,Cash,3200.87,0,10,0
+2025-10-13,Food,Credit Card,3393.33,0,10,0
+2025-10-15,Healthcare,UPI,4739.61,2,10,0
+2025-10-15,Transport,Debit Card,3717.86,2,10,0
+2025-10-15,Education,Credit Card,4453.78,2,10,0
+2025-10-16,Transport,UPI,3231.24,3,10,0
+2025-10-16,Food,UPI,1381.65,3,10,0
+2025-10-16,Travel,Debit Card,2974.79,3,10,0
+2025-10-16,Bills,Net Banking,3331.89,3,10,0
+2025-10-16,Entertainment,UPI,2985.42,3,10,0
+2025-10-17,Food,UPI,883.27,4,10,0
+2025-10-17,Bills,UPI,220.58,4,10,0
+2025-10-19,Bills,Net Banking,2880.46,6,10,1
+2025-10-19,Shopping,Cash,1665.38,6,10,1
+2025-10-20,Entertainment,UPI,636.54,0,10,0
+2025-10-20,Entertainment,Debit Card,215.25,0,10,0
+2025-10-21,Food,Debit Card,1131.29,1,10,0
+2025-10-21,Healthcare,Debit Card,2602.51,1,10,0
+2025-10-21,Food,Debit Card,1762.31,1,10,0
+2025-10-21,Shopping,Debit Card,2659.8,1,10,0
+2025-10-22,Healthcare,Cash,50.93,2,10,0
+2025-10-23,Transport,UPI,3315.17,3,10,0
+2025-10-25,Transport,Net Banking,2467.45,5,10,1
+2025-10-26,Healthcare,Debit Card,2271.82,6,10,1
+2025-10-27,Healthcare,Debit Card,1042.77,0,10,0
+2025-10-27,Entertainment,Credit Card,1966.82,0,10,0
+2025-10-28,Education,Debit Card,4243.99,1,10,0
+2025-10-28,Healthcare,UPI,2846.67,1,10,0
+2025-10-28,Shopping,UPI,1891.07,1,10,0
+2025-10-29,Travel,UPI,1320.64,2,10,0
+2025-10-29,Transport,Net Banking,4859.09,2,10,0
+2025-10-30,Entertainment,Cash,2756.96,3,10,0
+2025-10-30,Education,Net Banking,970.81,3,10,0
+2025-10-30,Food,Net Banking,949.61,3,10,0
+2025-10-30,Transport,Debit Card,4124.65,3,10,0
+2025-10-31,Education,Cash,4277.97,4,10,0
+2025-10-31,Food,UPI,3954.57,4,10,0
+2025-10-31,Travel,Net Banking,2747.0,4,10,0
+2025-10-31,Shopping,UPI,867.76,4,10,0
+2025-10-31,Transport,Net Banking,456.92,4,10,0
+2025-11-01,Healthcare,Credit Card,2610.33,5,11,1
+2025-11-01,Bills,Debit Card,672.34,5,11,1
+2025-11-02,Education,Debit Card,2107.43,6,11,1
+2025-11-02,Transport,Net Banking,383.55,6,11,1
+2025-11-02,Food,UPI,1989.7,6,11,1
+2025-11-03,Food,Credit Card,1116.87,0,11,0
+2025-11-03,Entertainment,Cash,955.93,0,11,0
+2025-11-04,Entertainment,Debit Card,1462.19,1,11,0
+2025-11-04,Travel,Net Banking,4767.45,1,11,0
+2025-11-04,Healthcare,Debit Card,1083.88,1,11,0
+2025-11-05,Bills,Net Banking,280.18,2,11,0
+2025-11-06,Education,UPI,3945.5,3,11,0
+2025-11-06,Bills,UPI,2279.8,3,11,0
+2025-11-07,Transport,Debit Card,4863.48,4,11,0
+2025-11-07,Entertainment,Net Banking,541.55,4,11,0
+2025-11-07,Entertainment,Cash,4951.53,4,11,0
+2025-11-08,Education,Debit Card,1693.89,5,11,1
+2025-11-08,Education,UPI,2517.93,5,11,1
+2025-11-08,Travel,Credit Card,2327.01,5,11,1
+2025-11-09,Entertainment,Cash,3123.5,6,11,1
+2025-11-09,Education,Debit Card,2049.29,6,11,1
+2025-11-10,Healthcare,UPI,3821.44,0,11,0
+2025-11-10,Travel,Credit Card,1222.08,0,11,0
+2025-11-10,Transport,UPI,2666.46,0,11,0
+2025-11-11,Entertainment,Net Banking,2071.12,1,11,0
+2025-11-11,Transport,UPI,4690.02,1,11,0
+2025-11-11,Healthcare,UPI,2101.63,1,11,0
+2025-11-12,Travel,Cash,4266.61,2,11,0
+2025-11-12,Bills,UPI,205.54,2,11,0
+2025-11-12,Entertainment,Debit Card,4903.56,2,11,0
+2025-11-13,Shopping,Credit Card,4722.71,3,11,0
+2025-11-13,Food,Credit Card,4301.84,3,11,0
+2025-11-13,Shopping,Credit Card,2433.67,3,11,0
+2025-11-13,Bills,UPI,4650.66,3,11,0
+2025-11-14,Healthcare,UPI,2822.45,4,11,0
+2025-11-14,Shopping,Net Banking,3054.04,4,11,0
+2025-11-14,Travel,Debit Card,431.54,4,11,0
+2025-11-14,Entertainment,Cash,4499.29,4,11,0
+2025-11-15,Transport,Net Banking,1883.47,5,11,1
+2025-11-15,Healthcare,Credit Card,1163.21,5,11,1
+2025-11-16,Shopping,Debit Card,790.53,6,11,1
+2025-11-16,Healthcare,UPI,1578.73,6,11,1
+2025-11-16,Food,Cash,4737.83,6,11,1
+2025-11-17,Entertainment,Net Banking,4705.22,0,11,0
+2025-11-17,Transport,UPI,2971.91,0,11,0
+2025-11-18,Healthcare,Debit Card,539.42,1,11,0
+2025-11-18,Bills,Credit Card,202.75,1,11,0
+2025-11-19,Food,UPI,737.41,2,11,0
+2025-11-19,Education,UPI,4980.81,2,11,0
+2025-11-19,Entertainment,UPI,3761.76,2,11,0
+2025-11-20,Education,Debit Card,665.7,3,11,0
+2025-11-20,Shopping,Cash,2817.96,3,11,0
+2025-11-21,Shopping,Net Banking,3419.74,4,11,0
+2025-11-21,Bills,Net Banking,1547.12,4,11,0
+2025-11-21,Bills,Credit Card,388.29,4,11,0
+2025-11-22,Food,Net Banking,129.51,5,11,1
+2025-11-22,Bills,Credit Card,499.07,5,11,1
+2025-11-22,Healthcare,Credit Card,3014.1,5,11,1
+2025-11-22,Healthcare,Net Banking,1960.08,5,11,1
+2025-11-23,Travel,Debit Card,512.37,6,11,1
+2025-11-23,Shopping,Credit Card,4142.24,6,11,1
+2025-11-23,Entertainment,Net Banking,1604.6,6,11,1
+2025-11-24,Healthcare,Cash,3086.69,0,11,0
+2025-11-25,Food,UPI,2119.05,1,11,0
+2025-11-26,Healthcare,UPI,2006.27,2,11,0
+2025-11-26,Healthcare,Credit Card,262.88,2,11,0
+2025-11-26,Travel,Debit Card,3218.98,2,11,0
+2025-11-27,Entertainment,Cash,4875.43,3,11,0
+2025-11-27,Travel,UPI,693.21,3,11,0
+2025-11-27,Food,Credit Card,1550.81,3,11,0
+2025-11-27,Education,Net Banking,3703.44,3,11,0
+2025-11-29,Entertainment,Debit Card,4764.71,5,11,1
+2025-12-01,Education,Net Banking,3342.47,0,12,0
+2025-12-01,Entertainment,Credit Card,2769.08,0,12,0
+2025-12-01,Shopping,Cash,2516.27,0,12,0
+2025-12-01,Healthcare,Credit Card,2321.87,0,12,0
+2025-12-02,Shopping,Debit Card,2234.06,1,12,0
+2025-12-02,Bills,UPI,1916.08,1,12,0
+2025-12-03,Healthcare,Credit Card,201.22,2,12,0
+2025-12-03,Healthcare,Credit Card,2838.46,2,12,0
+2025-12-04,Education,Cash,1232.34,3,12,0
+2025-12-04,Food,UPI,589.02,3,12,0
+2025-12-04,Transport,Debit Card,3956.35,3,12,0
+2025-12-04,Bills,Credit Card,2822.9,3,12,0
+2025-12-05,Bills,Credit Card,804.03,4,12,0
+2025-12-05,Food,UPI,2937.17,4,12,0
+2025-12-06,Bills,Debit Card,1381.35,5,12,1
+2025-12-06,Healthcare,Cash,3642.3,5,12,1
+2025-12-06,Healthcare,Net Banking,3083.86,5,12,1
+2025-12-06,Shopping,Credit Card,4836.91,5,12,1
+2025-12-06,Entertainment,Credit Card,2205.75,5,12,1
+2025-12-07,Entertainment,UPI,1491.16,6,12,1
+2025-12-07,Travel,Cash,3568.88,6,12,1
+2025-12-07,Education,UPI,2826.33,6,12,1
+2025-12-08,Travel,Credit Card,1731.86,0,12,0
+2025-12-08,Healthcare,Debit Card,3424.66,0,12,0
+2025-12-08,Bills,Debit Card,1881.76,0,12,0
+2025-12-08,Bills,Net Banking,2673.46,0,12,0
+2025-12-08,Bills,Debit Card,459.44,0,12,0
+2025-12-08,Food,UPI,3565.17,0,12,0
+2025-12-09,Healthcare,Cash,2136.15,1,12,0
+2025-12-10,Transport,UPI,1018.27,2,12,0
+2025-12-10,Food,Credit Card,2831.86,2,12,0
+2025-12-11,Education,Debit Card,4416.57,3,12,0
+2025-12-11,Healthcare,UPI,2017.04,3,12,0
+2025-12-12,Transport,Debit Card,370.2,4,12,0
+2025-12-12,Transport,UPI,3968.91,4,12,0
+2025-12-12,Healthcare,UPI,1735.01,4,12,0
+2025-12-12,Shopping,Debit Card,4899.92,4,12,0
+2025-12-12,Entertainment,Debit Card,4974.55,4,12,0
+2025-12-12,Transport,Net Banking,3129.1,4,12,0
+2025-12-12,Education,Debit Card,2844.91,4,12,0
+2025-12-13,Transport,Cash,2063.04,5,12,1
+2025-12-14,Healthcare,Credit Card,3189.98,6,12,1
+2025-12-14,Healthcare,Net Banking,1247.35,6,12,1
+2025-12-14,Travel,UPI,4226.5,6,12,1
+2025-12-14,Transport,Credit Card,3638.66,6,12,1
+2025-12-15,Transport,Net Banking,4364.41,0,12,0
+2025-12-15,Food,Cash,369.23,0,12,0
+2025-12-15,Education,UPI,4541.53,0,12,0
+2025-12-15,Education,Credit Card,867.95,0,12,0
+2025-12-15,Transport,Debit Card,4616.98,0,12,0
+2025-12-16,Transport,Debit Card,3914.62,1,12,0
+2025-12-16,Entertainment,UPI,783.48,1,12,0
+2025-12-16,Bills,Cash,4888.39,1,12,0
+2025-12-16,Travel,Net Banking,3179.19,1,12,0
+2025-12-17,Travel,Debit Card,4367.07,2,12,0
+2025-12-17,Healthcare,Net Banking,3272.24,2,12,0
+2025-12-18,Healthcare,UPI,510.5,3,12,0
+2025-12-18,Transport,Debit Card,4050.96,3,12,0
+2025-12-18,Transport,Debit Card,2680.02,3,12,0
+2025-12-20,Education,Debit Card,3808.79,5,12,1
+2025-12-21,Transport,UPI,2768.2,6,12,1
+2025-12-21,Education,Cash,4523.6,6,12,1
+2025-12-21,Entertainment,UPI,722.16,6,12,1
+2025-12-21,Shopping,Credit Card,4092.78,6,12,1
+2025-12-22,Transport,Debit Card,3586.33,0,12,0
+2025-12-23,Bills,Net Banking,268.6,1,12,0
+2025-12-23,Education,Cash,1370.04,1,12,0
+2025-12-23,Shopping,Debit Card,2319.41,1,12,0
+2025-12-24,Healthcare,Net Banking,3920.98,2,12,0
+2025-12-24,Travel,Credit Card,2828.4,2,12,0
+2025-12-25,Shopping,Debit Card,656.05,3,12,0
+2025-12-25,Entertainment,Debit Card,3293.65,3,12,0
+2025-12-26,Bills,Debit Card,622.9,4,12,0
+2025-12-26,Education,Debit Card,2888.08,4,12,0
+2025-12-26,Food,Net Banking,4110.87,4,12,0
+2025-12-26,Healthcare,Net Banking,532.93,4,12,0
+2025-12-26,Travel,UPI,4231.71,4,12,0
+2025-12-26,Entertainment,Cash,277.98,4,12,0
+2025-12-27,Transport,Credit Card,1381.39,5,12,1
+2025-12-27,Healthcare,UPI,3178.84,5,12,1
+2025-12-29,Transport,Debit Card,3880.84,0,12,0
+2025-12-30,Bills,Debit Card,1917.7,1,12,0
+2025-12-30,Healthcare,Credit Card,996.39,1,12,0
+2025-12-31,Education,Cash,3781.46,2,12,0
+2025-12-31,Travel,Cash,3227.21,2,12,0
+2025-12-31,Food,UPI,1734.84,2,12,0
+2025-12-31,Healthcare,Cash,4092.58,2,12,0
+2025-12-31,Transport,Debit Card,1181.01,2,12,0
+2025-12-31,Food,Cash,3198.41,2,12,0
